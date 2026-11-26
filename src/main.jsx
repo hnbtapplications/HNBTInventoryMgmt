@@ -23,19 +23,13 @@ import {
   deleteMasterItemFromDB,
   syncAllLocalToDB
 } from "./supabase";
+import initialProducts from "./initialProducts.json";
 
 const defaultBrands = ["Dell", "Logitech", "Crucial", "HP", "Lenovo", "Samsung", "Kingston", "Asus", "Acer"];
 const defaultCategories = ["Mouse", "Keyboard", "RAM", "SSD", "Cable", "Monitor", "Power Supply", "Motherboard", "Accessories"];
 const defaultUnits = ["Nos", "Pcs", "Box", "Set", "Mtr", "Kg", "Pkt", "Roll"];
 
-const seedProducts = [
-  { id:"HB-001", name:"Dell MS116 USB Mouse", category:"Mouse", brand:"Dell", unit:"Nos", purchase:350, sale:450, min:10, bangalore:20, hosur:10 },
-  { id:"HB-002", name:"Dell KB216 Keyboard", category:"Keyboard", brand:"Dell", unit:"Nos", purchase:650, sale:800, min:5, bangalore:15, hosur:1 },
-  { id:"HB-003", name:"Dell WM126 Wireless Mouse", category:"Mouse", brand:"Dell", unit:"Nos", purchase:650, sale:850, min:10, bangalore:43, hosur:28 },
-  { id:"HB-004", name:"Logitech M170 Wireless Mouse", category:"Mouse", brand:"Logitech", unit:"Nos", purchase:650, sale:850, min:5, bangalore:0, hosur:10 },
-  { id:"HB-005", name:"Crucial 8GB DDR4 Laptop RAM", category:"RAM", brand:"Crucial", unit:"Nos", purchase:1400, sale:1800, min:5, bangalore:24, hosur:0 },
-  { id:"HB-006", name:"Crucial 16GB DDR4 Laptop RAM", category:"RAM", brand:"Crucial", unit:"Nos", purchase:2500, sale:3100, min:3, bangalore:11, hosur:0 },
-];
+const seedProducts = initialProducts;
 
 function getMovementTime(m){
   if (m.timestamp) return Number(m.timestamp);
@@ -131,7 +125,15 @@ function App(){
   const [currentTab, setCurrentTab] = useState("inventory"); // "inventory" | "reports"
   const [reportType, setReportType] = useState("product-ledger"); // "product-ledger" | "all-movements" | "low-stock" | "monthly-statement"
 
-  const [products,setProducts] = useState(() => JSON.parse(localStorage.getItem("hb_products") || "null") || seedProducts);
+  const [products,setProducts] = useState(() => {
+    const local = JSON.parse(localStorage.getItem("hb_products") || "null");
+    if (Array.isArray(local) && local.length >= initialProducts.length) return local;
+    const byId = new Map(initialProducts.map(p => [p.id, p]));
+    if (Array.isArray(local)) {
+      local.forEach(p => byId.set(p.id, { ...(byId.get(p.id) || {}), ...p }));
+    }
+    return Array.from(byId.values());
+  });
   const [movements,setMovements] = useState(() => JSON.parse(localStorage.getItem("hb_movements") || "[]"));
   const [brands,setBrands] = useState(() => JSON.parse(localStorage.getItem("hb_brands") || "null") || defaultBrands);
   const [categories,setCategories] = useState(() => JSON.parse(localStorage.getItem("hb_categories") || "null") || defaultCategories);
@@ -209,8 +211,13 @@ function App(){
           fetchMastersFromDB()
         ]);
 
-        if (Array.isArray(cloudProds)) {
-          setProducts(cloudProds);
+        if (Array.isArray(cloudProds) && cloudProds.length > 0) {
+          setProducts(prev => {
+            const byId = new Map(initialProducts.map(p => [p.id, p]));
+            (prev || []).forEach(p => byId.set(p.id, { ...(byId.get(p.id) || {}), ...p }));
+            cloudProds.forEach(p => byId.set(p.id, { ...(byId.get(p.id) || {}), ...p }));
+            return Array.from(byId.values());
+          });
         }
         if (Array.isArray(cloudMovs)) {
           setMovements(cloudMovs);
@@ -394,9 +401,14 @@ function App(){
         fetchMastersFromDB()
       ]);
 
-      if (Array.isArray(prods)) {
-        setCloudSyncMsg(`✅ Connected successfully to Supabase! Loaded ${prods.length} products and ${(movs || []).length} movements.`);
-        setProducts(prods);
+      if (Array.isArray(prods) && prods.length > 0) {
+        setProducts(prev => {
+          const byId = new Map(initialProducts.map(p => [p.id, p]));
+          (prev || []).forEach(p => byId.set(p.id, { ...(byId.get(p.id) || {}), ...p }));
+          prods.forEach(p => byId.set(p.id, { ...(byId.get(p.id) || {}), ...p }));
+          return Array.from(byId.values());
+        });
+        setCloudSyncMsg(`✅ Connected successfully to Supabase! Loaded ${Math.max(prods.length, initialProducts.length)} products and ${(movs || []).length} movements.`);
         if (movs && movs.length > 0) setMovements(movs);
         if (masters) {
           if (masters.brands?.length) setBrands(masters.brands);
@@ -426,7 +438,14 @@ function App(){
         fetchMovementsFromDB(),
         fetchMastersFromDB()
       ]);
-      if (Array.isArray(cloudProds)) setProducts(cloudProds);
+      if (Array.isArray(cloudProds) && cloudProds.length > 0) {
+        setProducts(prev => {
+          const byId = new Map(initialProducts.map(p => [p.id, p]));
+          (prev || []).forEach(p => byId.set(p.id, { ...(byId.get(p.id) || {}), ...p }));
+          cloudProds.forEach(p => byId.set(p.id, { ...(byId.get(p.id) || {}), ...p }));
+          return Array.from(byId.values());
+        });
+      }
       if (Array.isArray(cloudMovs)) setMovements(cloudMovs);
       if (cloudMasters) {
         if (cloudMasters.brands?.length) setBrands(cloudMasters.brands);
