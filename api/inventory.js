@@ -5,7 +5,7 @@ export default async function handler(req,res){res.setHeader("Cache-Control","no
  if(req.method==="GET"&&op==="products"){let rows=await rest("products?select=*&order=id.asc");if(s.role!=="admin"&&s.branch!=="Both")rows=(rows||[]).map(p=>({...p,[s.branch==="Hosur"?"bangalore":"hosur"]:0}));return res.json(rows||[])}
  if(req.method==="GET"&&op==="movements"){let q="movements?select=*&order=timestamp.desc";if(s.role!=="admin"&&s.branch!=="Both")q+=`&branch=eq.${encodeURIComponent(s.branch)}`;return res.json(await rest(q)||[])}
  if(req.method==="GET"&&op==="masters")return res.json({brands:(await rest("brands?select=name")||[]).map(x=>x.name),categories:(await rest("categories?select=name")||[]).map(x=>x.name),units:(await rest("units?select=name")||[]).map(x=>x.name)});
- if(req.method==="GET"&&op==="audit"){if(!perm(s,"can_view_audit_logs"))return res.status(403).json({error:"Not permitted"});let q="audit_logs?select=*&order=created_at.desc&limit=500";if(s.role!=="admin"&&s.branch!=="Both")q+=`&branch=eq.${encodeURIComponent(s.branch)}`;return res.json(await rest(q)||[])}
+ if(req.method==="GET"&&op==="audit"){if(!perm(s,"can_view_audit_logs"))return res.status(403).json({error:"Not permitted"});let q="audit_logs?select=*&action=neq.SERVICING_WORKBENCH_STATE&order=created_at.desc&limit=500";if(s.role!=="admin"&&s.branch!=="Both")q+=`&branch=eq.${encodeURIComponent(s.branch)}`;return res.json(await rest(q)||[])}
  if(req.method!=="POST")return res.status(405).json({error:"Method not allowed"});const b=req.body||{};
  if(op==="sync-all"){
    if(!perm(s,"can_manage_products")&&!perm(s,"can_stock_movement")&&s.role!=="admin")return res.status(403).json({error:"Permission required to sync inventory"});
