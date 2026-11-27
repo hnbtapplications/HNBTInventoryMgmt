@@ -125,14 +125,16 @@ function App(){
   const [currentTab, setCurrentTab] = useState("inventory"); // "inventory" | "reports"
   const [reportType, setReportType] = useState("product-ledger"); // "product-ledger" | "all-movements" | "low-stock" | "monthly-statement"
 
+  const CATALOG_VERSION = "2026_11_27_hosur_v1";
   const [products,setProducts] = useState(() => {
-    const local = JSON.parse(localStorage.getItem("hb_products") || "null");
-    if (Array.isArray(local) && local.length >= initialProducts.length) return local;
-    const byId = new Map(initialProducts.map(p => [p.id, p]));
-    if (Array.isArray(local)) {
-      local.forEach(p => byId.set(p.id, { ...(byId.get(p.id) || {}), ...p }));
+    if (localStorage.getItem("hb_catalog_version") !== CATALOG_VERSION) {
+      localStorage.setItem("hb_catalog_version", CATALOG_VERSION);
+      localStorage.setItem("hb_products", JSON.stringify(initialProducts));
+      return initialProducts;
     }
-    return Array.from(byId.values());
+    const local = JSON.parse(localStorage.getItem("hb_products") || "null");
+    if (Array.isArray(local) && local.length > 0) return local;
+    return initialProducts;
   });
   const [movements,setMovements] = useState(() => JSON.parse(localStorage.getItem("hb_movements") || "[]"));
   const [brands,setBrands] = useState(() => JSON.parse(localStorage.getItem("hb_brands") || "null") || defaultBrands);
@@ -212,12 +214,8 @@ function App(){
         ]);
 
         if (Array.isArray(cloudProds) && cloudProds.length > 0) {
-          setProducts(prev => {
-            const byId = new Map(initialProducts.map(p => [p.id, p]));
-            (prev || []).forEach(p => byId.set(p.id, { ...(byId.get(p.id) || {}), ...p }));
-            cloudProds.forEach(p => byId.set(p.id, { ...(byId.get(p.id) || {}), ...p }));
-            return Array.from(byId.values());
-          });
+          setProducts(cloudProds);
+          localStorage.setItem("hb_products", JSON.stringify(cloudProds));
         }
         if (Array.isArray(cloudMovs)) {
           setMovements(cloudMovs);
@@ -402,13 +400,9 @@ function App(){
       ]);
 
       if (Array.isArray(prods) && prods.length > 0) {
-        setProducts(prev => {
-          const byId = new Map(initialProducts.map(p => [p.id, p]));
-          (prev || []).forEach(p => byId.set(p.id, { ...(byId.get(p.id) || {}), ...p }));
-          prods.forEach(p => byId.set(p.id, { ...(byId.get(p.id) || {}), ...p }));
-          return Array.from(byId.values());
-        });
-        setCloudSyncMsg(`✅ Connected successfully to Supabase! Loaded ${Math.max(prods.length, initialProducts.length)} products and ${(movs || []).length} movements.`);
+        setProducts(prods);
+        localStorage.setItem("hb_products", JSON.stringify(prods));
+        setCloudSyncMsg(`✅ Connected successfully to Supabase! Loaded ${prods.length} products and ${(movs || []).length} movements.`);
         if (movs && movs.length > 0) setMovements(movs);
         if (masters) {
           if (masters.brands?.length) setBrands(masters.brands);
@@ -439,12 +433,8 @@ function App(){
         fetchMastersFromDB()
       ]);
       if (Array.isArray(cloudProds) && cloudProds.length > 0) {
-        setProducts(prev => {
-          const byId = new Map(initialProducts.map(p => [p.id, p]));
-          (prev || []).forEach(p => byId.set(p.id, { ...(byId.get(p.id) || {}), ...p }));
-          cloudProds.forEach(p => byId.set(p.id, { ...(byId.get(p.id) || {}), ...p }));
-          return Array.from(byId.values());
-        });
+        setProducts(cloudProds);
+        localStorage.setItem("hb_products", JSON.stringify(cloudProds));
       }
       if (Array.isArray(cloudMovs)) setMovements(cloudMovs);
       if (cloudMasters) {
