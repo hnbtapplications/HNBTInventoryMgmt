@@ -8,7 +8,7 @@
     "purchase": 550,
     "sale": 650,
     "min": 5,
-    "bangalore": 0,
+    "bangalore": 7,
     "hosur": 3
   },
   {
@@ -20,7 +20,7 @@
     "purchase": 250,
     "sale": 350,
     "min": 5,
-    "bangalore": 0,
+    "bangalore": 37,
     "hosur": 11
   },
   {
@@ -32,7 +32,7 @@
     "purchase": 650,
     "sale": 850,
     "min": 5,
-    "bangalore": 0,
+    "bangalore": 11,
     "hosur": 21
   },
   {
@@ -44,7 +44,7 @@
     "purchase": 550,
     "sale": 750,
     "min": 5,
-    "bangalore": 0,
+    "bangalore": 10,
     "hosur": 5
   },
   {
@@ -104,7 +104,7 @@
     "purchase": 450,
     "sale": 650,
     "min": 5,
-    "bangalore": 0,
+    "bangalore": 1,
     "hosur": 2
   },
   {
@@ -128,7 +128,7 @@
     "purchase": 2000,
     "sale": 489,
     "min": 5,
-    "bangalore": 0,
+    "bangalore": 10,
     "hosur": 10
   },
   {
@@ -212,7 +212,7 @@
     "purchase": 350,
     "sale": 413,
     "min": 5,
-    "bangalore": 0,
+    "bangalore": 14,
     "hosur": 5
   },
   {
@@ -224,7 +224,7 @@
     "purchase": 350,
     "sale": 413,
     "min": 5,
-    "bangalore": 0,
+    "bangalore": 20,
     "hosur": 10
   },
   {
@@ -320,7 +320,7 @@
     "purchase": 180,
     "sale": 250,
     "min": 5,
-    "bangalore": 0,
+    "bangalore": 1,
     "hosur": 1
   },
   {
@@ -344,7 +344,7 @@
     "purchase": 120,
     "sale": 180,
     "min": 5,
-    "bangalore": 0,
+    "bangalore": 25,
     "hosur": 3
   },
   {
@@ -452,7 +452,7 @@
     "purchase": 275,
     "sale": 316,
     "min": 5,
-    "bangalore": 0,
+    "bangalore": 100,
     "hosur": 150
   },
   {
@@ -488,7 +488,7 @@
     "purchase": 38,
     "sale": 44,
     "min": 5,
-    "bangalore": 0,
+    "bangalore": 4,
     "hosur": 19
   },
   {
@@ -500,7 +500,7 @@
     "purchase": 550,
     "sale": 402,
     "min": 5,
-    "bangalore": 0,
+    "bangalore": 1,
     "hosur": 1
   },
   {
@@ -536,7 +536,7 @@
     "purchase": 150,
     "sale": 220,
     "min": 5,
-    "bangalore": 0,
+    "bangalore": 3,
     "hosur": 3
   },
   {
@@ -560,7 +560,7 @@
     "purchase": 250,
     "sale": 380,
     "min": 5,
-    "bangalore": 0,
+    "bangalore": 1,
     "hosur": 1
   },
   {
@@ -632,7 +632,7 @@
     "purchase": 150,
     "sale": 220,
     "min": 5,
-    "bangalore": 0,
+    "bangalore": 1,
     "hosur": 1
   },
   {
@@ -656,7 +656,7 @@
     "purchase": 750,
     "sale": 1100,
     "min": 5,
-    "bangalore": 0,
+    "bangalore": 3,
     "hosur": 2
   },
   {
@@ -740,7 +740,7 @@
     "purchase": 20,
     "sale": 40,
     "min": 5,
-    "bangalore": 0,
+    "bangalore": 3,
     "hosur": 5
   },
   {
@@ -776,7 +776,7 @@
     "purchase": 80,
     "sale": 150,
     "min": 5,
-    "bangalore": 0,
+    "bangalore": 1,
     "hosur": 5
   },
   {
@@ -788,7 +788,7 @@
     "purchase": 60,
     "sale": 120,
     "min": 5,
-    "bangalore": 0,
+    "bangalore": 8,
     "hosur": 44
   },
   {
@@ -836,7 +836,7 @@
     "purchase": 350,
     "sale": 500,
     "min": 5,
-    "bangalore": 0,
+    "bangalore": 1,
     "hosur": 3
   },
   {
@@ -860,7 +860,7 @@
     "purchase": 450,
     "sale": 650,
     "min": 5,
-    "bangalore": 0,
+    "bangalore": 1,
     "hosur": 1
   },
   {
@@ -944,7 +944,439 @@
     "purchase": 120,
     "sale": 250,
     "min": 5,
-    "bangalore": 0,
+    "bangalore": 2,
     "hosur": 1
+  },
+  {
+    "id": "HB-800080",
+    "name": "Logitech Wireless Mouse M171",
+    "brand": "Logitech",
+    "category": "Desktop Accessories",
+    "unit": "Nos",
+    "purchase": 600,
+    "sale": 750,
+    "min": 5,
+    "bangalore": 2,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800081",
+    "name": "Logitech Wired Keyboard K120 Corded",
+    "brand": "Logitech",
+    "category": "Desktop Accessories",
+    "unit": "Nos",
+    "purchase": 450,
+    "sale": 600,
+    "min": 5,
+    "bangalore": 1,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800082",
+    "name": "Ranz HDMI Cable 15M",
+    "brand": "Ranz",
+    "category": "AV Accessories",
+    "unit": "Nos",
+    "purchase": 550,
+    "sale": 750,
+    "min": 5,
+    "bangalore": 1,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800083",
+    "name": "Ranz Cat6 UTP Patch Cord 1.5 Mts",
+    "brand": "Ranz",
+    "category": "Networking",
+    "unit": "Nos",
+    "purchase": 65,
+    "sale": 95,
+    "min": 5,
+    "bangalore": 20,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800084",
+    "name": "Ranz Cat6 UTP Patch Cord 10 Mts",
+    "brand": "Ranz",
+    "category": "Networking",
+    "unit": "Nos",
+    "purchase": 250,
+    "sale": 350,
+    "min": 5,
+    "bangalore": 5,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800085",
+    "name": "Ranz USB 2.0 Male to Female Cable 3 Mts ( White )",
+    "brand": "Ranz",
+    "category": "Accessories",
+    "unit": "Nos",
+    "purchase": 120,
+    "sale": 180,
+    "min": 5,
+    "bangalore": 1,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800086",
+    "name": "Ranz Mini DP to HDMI Converter",
+    "brand": "Ranz",
+    "category": "AV Accessories",
+    "unit": "Nos",
+    "purchase": 280,
+    "sale": 400,
+    "min": 5,
+    "bangalore": 2,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800087",
+    "name": "Ranz DP to VGA Converter",
+    "brand": "Ranz",
+    "category": "AV Accessories",
+    "unit": "Nos",
+    "purchase": 280,
+    "sale": 400,
+    "min": 5,
+    "bangalore": 1,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800088",
+    "name": "Ranz 12v 1Amp Adaptor",
+    "brand": "Ranz",
+    "category": "Accessories",
+    "unit": "Nos",
+    "purchase": 150,
+    "sale": 220,
+    "min": 5,
+    "bangalore": 1,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800089",
+    "name": "Stackfine Cat6 Patch Cord 5 Mts",
+    "brand": "Stackfine",
+    "category": "Networking",
+    "unit": "Nos",
+    "purchase": 180,
+    "sale": 250,
+    "min": 5,
+    "bangalore": 21,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800090",
+    "name": "Imported Display Port 1.5 Mts",
+    "brand": "Imported",
+    "category": "AV Accessories",
+    "unit": "Nos",
+    "purchase": 180,
+    "sale": 260,
+    "min": 5,
+    "bangalore": 1,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800091",
+    "name": "Live Tech VGA to HDMI Converter",
+    "brand": "Live Tech",
+    "category": "AV Accessories",
+    "unit": "Nos",
+    "purchase": 350,
+    "sale": 480,
+    "min": 5,
+    "bangalore": 2,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800092",
+    "name": "NT Tech Desktop Power Cord 2Mts",
+    "brand": "NT",
+    "category": "Desktop Accessories",
+    "unit": "Nos",
+    "purchase": 85,
+    "sale": 120,
+    "min": 5,
+    "bangalore": 1,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800093",
+    "name": "NT Tech USB Male to Male (Black) 3 Mts",
+    "brand": "NT",
+    "category": "Accessories",
+    "unit": "Nos",
+    "purchase": 120,
+    "sale": 180,
+    "min": 5,
+    "bangalore": 1,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800094",
+    "name": "F4 USB Male to Female 1.5 Mts Cable",
+    "brand": "Generic",
+    "category": "Accessories",
+    "unit": "Nos",
+    "purchase": 80,
+    "sale": 120,
+    "min": 5,
+    "bangalore": 1,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800095",
+    "name": "Imported Desktop Power Cord",
+    "brand": "Imported",
+    "category": "Desktop Accessories",
+    "unit": "Nos",
+    "purchase": 65,
+    "sale": 95,
+    "min": 5,
+    "bangalore": 20,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800096",
+    "name": "HP 16GB v236w 2.0 Pendrive",
+    "brand": "HP",
+    "category": "Pendrive",
+    "unit": "Nos",
+    "purchase": 280,
+    "sale": 380,
+    "min": 5,
+    "bangalore": 4,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800097",
+    "name": "OTG Type C to USB",
+    "brand": "Generic",
+    "category": "Accessories",
+    "unit": "Nos",
+    "purchase": 45,
+    "sale": 80,
+    "min": 5,
+    "bangalore": 7,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800098",
+    "name": "Lenovo 65w USB (Slim) Adapter",
+    "brand": "Lenovo",
+    "category": "Laptop Accessories",
+    "unit": "Nos",
+    "purchase": 850,
+    "sale": 1250,
+    "min": 5,
+    "bangalore": 1,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800099",
+    "name": "HP 65W Type C Adapter",
+    "brand": "HP",
+    "category": "Laptop Accessories",
+    "unit": "Nos",
+    "purchase": 850,
+    "sale": 1250,
+    "min": 5,
+    "bangalore": 4,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800100",
+    "name": "Toshiba Canvio Ready 1TB Portable HDD",
+    "brand": "Toshiba",
+    "category": "Hard Drives",
+    "unit": "Nos",
+    "purchase": 3800,
+    "sale": 4500,
+    "min": 5,
+    "bangalore": 4,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800101",
+    "name": "Duracell Battery AA8",
+    "brand": "Generic",
+    "category": "Accessories",
+    "unit": "Nos",
+    "purchase": 180,
+    "sale": 240,
+    "min": 5,
+    "bangalore": 3,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800102",
+    "name": "Lithium CMOS Battery CR1220",
+    "brand": "Generic",
+    "category": "Desktop Accessories",
+    "unit": "Nos",
+    "purchase": 25,
+    "sale": 45,
+    "min": 5,
+    "bangalore": 10,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800103",
+    "name": "Dell Pro 14 Laptop (PC14250) - U5-235U / 16 GB / 512 GB SSD / 14\" FHD / FPR / Win 11 Pro / Silver / 3Yrs ADP/ with Backpack",
+    "brand": "Dell",
+    "category": "Laptop",
+    "unit": "Nos",
+    "purchase": 52000,
+    "sale": 58000,
+    "min": 5,
+    "bangalore": 2,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800104",
+    "name": "Dell 22\" E2225HM",
+    "brand": "Dell",
+    "category": "Desktop",
+    "unit": "Nos",
+    "purchase": 6500,
+    "sale": 7800,
+    "min": 5,
+    "bangalore": 2,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800105",
+    "name": "Dell Pro QCT1250 : Core Ultra 5 235 / 8GB / 512GB SSD / Win 11 Pro / 3 Yrs Onsite",
+    "brand": "Dell",
+    "category": "Desktop",
+    "unit": "Nos",
+    "purchase": 42000,
+    "sale": 47000,
+    "min": 5,
+    "bangalore": 5,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800106",
+    "name": "HP LaserJet pro MFP M329dw",
+    "brand": "HP",
+    "category": "Printers",
+    "unit": "Nos",
+    "purchase": 28500,
+    "sale": 32000,
+    "min": 5,
+    "bangalore": 1,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800107",
+    "name": "HP LaserJet M208dw",
+    "brand": "HP",
+    "category": "Printers",
+    "unit": "Nos",
+    "purchase": 14500,
+    "sale": 17000,
+    "min": 5,
+    "bangalore": 1,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800108",
+    "name": "Aruba 24 Port Switch JL812A",
+    "brand": "Aruba",
+    "category": "Networking",
+    "unit": "Nos",
+    "purchase": 12500,
+    "sale": 15000,
+    "min": 5,
+    "bangalore": 1,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800109",
+    "name": "HNBT Bag",
+    "brand": "HNBT",
+    "category": "Accessories",
+    "unit": "Nos",
+    "purchase": 450,
+    "sale": 650,
+    "min": 5,
+    "bangalore": 1,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800110",
+    "name": "Dell Bag",
+    "brand": "Dell",
+    "category": "Accessories",
+    "unit": "Nos",
+    "purchase": 650,
+    "sale": 850,
+    "min": 5,
+    "bangalore": 5,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800111",
+    "name": "Lenovo Bag",
+    "brand": "Lenovo",
+    "category": "Accessories",
+    "unit": "Nos",
+    "purchase": 600,
+    "sale": 800,
+    "min": 5,
+    "bangalore": 6,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800112",
+    "name": "HP Bag",
+    "brand": "HP",
+    "category": "Accessories",
+    "unit": "Nos",
+    "purchase": 600,
+    "sale": 800,
+    "min": 5,
+    "bangalore": 8,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800113",
+    "name": "Imported USB to RS232",
+    "brand": "Imported",
+    "category": "AV Accessories",
+    "unit": "Nos",
+    "purchase": 220,
+    "sale": 320,
+    "min": 5,
+    "bangalore": 1,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800114",
+    "name": "Dell Latitude 5300 5310 7300 7400 42Wts OG74G/ 8JYHH/ 3KF82 Battery",
+    "brand": "Dell",
+    "category": "Laptop Accessories",
+    "unit": "Nos",
+    "purchase": 2400,
+    "sale": 3200,
+    "min": 5,
+    "bangalore": 2,
+    "hosur": 0
+  },
+  {
+    "id": "HB-800115",
+    "name": "Dell Alienware M15 R3 R5 R7 Inspiron 15 7000 (7510) Precision 5550 Vostro 15 7000 (7510) 56Wts 3Cell - 8FCTC/P8P1P/DVG8M",
+    "brand": "Dell",
+    "category": "Laptop Accessories",
+    "unit": "Nos",
+    "purchase": 2800,
+    "sale": 3600,
+    "min": 5,
+    "bangalore": 1,
+    "hosur": 0
   }
 ]
