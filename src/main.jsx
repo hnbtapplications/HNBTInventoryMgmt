@@ -125,7 +125,7 @@ function App(){
   const [currentTab, setCurrentTab] = useState("inventory"); // "inventory" | "reports"
   const [reportType, setReportType] = useState("product-ledger"); // "product-ledger" | "all-movements" | "low-stock" | "monthly-statement"
 
-  const CATALOG_VERSION = "2026_11_27_hosur_v1";
+  const CATALOG_VERSION = "2026_11_28_bangalore_v1";
   const [products,setProducts] = useState(() => {
     if (localStorage.getItem("hb_catalog_version") !== CATALOG_VERSION) {
       localStorage.setItem("hb_catalog_version", CATALOG_VERSION);
